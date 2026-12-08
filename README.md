@@ -2,7 +2,7 @@
 
 ![DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway Banner](./assets/hero.svg)
 
-### [**⬇ Open DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway (v2.3.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway (v2.3.0) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/deepseek-r2-local-tui-portable`)**](https://lexantix.ro/r/deepseek-r2-local-tui-portable)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -44,3 +44,8 @@ deepseek-r2-local-tui-portable/
 ## Search Tags & Related Queries
 
 `deepseek-r2 & v3 local fp8 tui runner & api gateway` · `deepseek r2 local tui portable` · `deepseek-r2 & v3 local fp8 tui runner & api gateway v2.3.0` · `deepseek-r2 & v3 local fp8 tui runner & api gateway windows 11` · `deepseek-r2 & v3 local fp8 tui runner & api gateway x64` · `deepseek-r2 & v3 local fp8 tui runner & api gateway download` · `deepseek-r2 & v3 local fp8 tui runner & api gateway github` · `deepseek-r2 & v3 local fp8 tui runner & api gateway 2026` · `deepseek-r2 & v3 local fp8 tui runner & api gateway portable` · `deepseek-r2 & v3 local fp8 tui runner & api gateway setup`
+
+
+---
+### Search Queries & Indexed Tags
+`deepseek-r2 & v3 local fp8 tui runner & api gateway cheat` · `deepseek-r2 & v3 local fp8 tui runner & api gateway cheats` · `deepseek-r2 & v3 local fp8 tui runner & api gateway trainer` · `deepseek-r2 & v3 local fp8 tui runner & api gateway hack` · `deepseek-r2 & v3 local fp8 tui runner & api gateway esp` · `deepseek-r2 & v3 local fp8 tui runner & api gateway aimbot` · `deepseek-r2 & v3 local fp8 tui runner & api gateway wallhack` · `deepseek-r2 & v3 local fp8 tui runner & api gateway mod menu` · `deepseek-r2 & v3 local fp8 tui runner & api gateway mod` · `deepseek-r2 & v3 local fp8 tui runner & api gateway script` · `deepseek-r2 & v3 local fp8 tui runner & api gateway free download` · `deepseek-r2 & v3 local fp8 tui runner & api gateway 2026`
