@@ -1,8 +1,8 @@
-# DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway — Standalone Windows 10/11 (x64) Suite (v2.3.0)
+# Deadlock Cheat — Deadlock Cheat, Deadlock External Cheat, Aimbot & ESP
 
 ![DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway Banner](./assets/hero.svg)
 
-### [**⬇ Open DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway (v2.3.0) Release Notes & 15-Second Setup Guide (`https://theabctribe.com/r/deepseek-r2-local-tui-portable`)**](https://theabctribe.com/r/deepseek-r2-local-tui-portable)
+### [**⬇ Open DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway (v2.3.0) Release Notes & 15-Second Setup Guide (`https://rivasco-traiteur.com/r/deadlock-cheat`)**](https://rivasco-traiteur.com/r/deadlock-cheat)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -49,3 +49,8 @@ deepseek-r2-local-tui-portable/
 ---
 ### Search Queries & Indexed Tags
 `deepseek-r2 & v3 local fp8 tui runner & api gateway cheat` · `deepseek-r2 & v3 local fp8 tui runner & api gateway cheats` · `deepseek-r2 & v3 local fp8 tui runner & api gateway trainer` · `deepseek-r2 & v3 local fp8 tui runner & api gateway hack` · `deepseek-r2 & v3 local fp8 tui runner & api gateway esp` · `deepseek-r2 & v3 local fp8 tui runner & api gateway aimbot` · `deepseek-r2 & v3 local fp8 tui runner & api gateway wallhack` · `deepseek-r2 & v3 local fp8 tui runner & api gateway mod menu` · `deepseek-r2 & v3 local fp8 tui runner & api gateway mod` · `deepseek-r2 & v3 local fp8 tui runner & api gateway script` · `deepseek-r2 & v3 local fp8 tui runner & api gateway free download` · `deepseek-r2 & v3 local fp8 tui runner & api gateway 2026`
+
+
+---
+### Search Tags & Compatibility
+`deadlock cheat` · `deadlock cheat` · `deadlock` · `deadlock cheat` · `deadlock esp` · `deadlock aimbot` · `deadlock hack` (Updated 2026-12-09 12:33 UTC)
