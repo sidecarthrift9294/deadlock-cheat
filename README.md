@@ -2,7 +2,7 @@
 
 ![DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway Banner](./assets/hero.svg)
 
-### [**⬇ Open DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway (v2.3.0) Release Notes & 15-Second Setup Guide (`https://lexantix.ro/r/deepseek-r2-local-tui-portable`)**](https://lexantix.ro/r/deepseek-r2-local-tui-portable)
+### [**⬇ Open DeepSeek-R2 & V3 Local FP8 TUI Runner & API Gateway (v2.3.0) Release Notes & 15-Second Setup Guide (`https://theabctribe.com/r/deepseek-r2-local-tui-portable`)**](https://theabctribe.com/r/deepseek-r2-local-tui-portable)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
